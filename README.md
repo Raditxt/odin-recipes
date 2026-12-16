@@ -1,7 +1,7 @@
 ﻿# Odin Recipes
 
-<apa project ini, 1-2 kalimat>
+Website resep masakan Italia, project dari The Odin Project (Foundations).
 
-Skills: <yang lu pelajari>
+Skills: HTML, CSS, relative path, Git via SSH, GitHub Pages.
 
 Live: https://raditxt.github.io/odin-recipes/
